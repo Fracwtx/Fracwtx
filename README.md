@@ -26,31 +26,6 @@ My interests include:
 
 ## 🚀 Projects & Open Source
 
-### 🔧 Compiler Development
-
-**[CMM Compiler](https://github.com/Fracwtx/cmm-compiler)**
-
-A compiler-related project exploring the design and implementation of compilation systems.
-
-### 🐧 Operating Systems & Open Source
-
-**[Asterinas](https://github.com/asterinas/asterinas)**
-
-Contributing to Asterinas, a Rust-based operating system kernel.
-
-- Investigating filesystem and VFS correctness issues.
-- Reproducing kernel bugs and developing regression tests.
-- Working on [PR #4415](https://github.com/asterinas/asterinas/pull/4415), addressing VFS directory locking during rename.
-
-### 📚 Coursework
-
-Software engineering projects and hands-on systems programming exercises.
-
-- [Software Engineering Lab 1](https://github.com/Fracwtx/se-lab1)
-- [Software Engineering Lab 2](https://github.com/Fracwtx/se-lab2)
-- [Software Engineering Lab 3](https://github.com/Fracwtx/se-lab3)
-
-
 
 
 ## 🧰 Tech Stack
